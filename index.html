@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Polished Diamond Graduate Course in Mumbai BKC by HRD Antwerp Education. Practical diamond grading, appraisal, and trade skills for jewellery professionals in Mumbai.">
+<meta name="keywords" content="polished diamond graduate course Mumbai, HRD Antwerp Mumbai, diamond grading course BKC, jewellery education Mumbai, diamond certification course">
+<meta name="author" content="HRD Antwerp Education Mumbai">
+<title>Polished Diamond Graduate Course Mumbai | HRD Antwerp Education</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { font-family:'Poppins',sans-serif; background:#f5f8fc; color:#1d2d4e; overflow-x:hidden; }
+a { color: inherit; text-decoration:none; }
+.container { width:min(1180px,96%); margin:0 auto; }
+header { position:sticky; top:0; z-index:50; background:rgba(255,255,255,0.96); backdrop-filter:blur(16px); border-bottom:1px solid rgba(0,53,102,0.08); }
+.navbar { display:flex; align-items:center; justify-content:space-between; gap:20px; padding:18px 0; }
+.brand { font-weight:700; letter-spacing:0.18em; color:#002b55; font-size:0.95rem; }
+.menu { display:flex; gap:24px; font-size:0.95rem; color:#4a617d; }
+.menu a:hover { color:#005ea7; }
+.hero { display:grid; grid-template-columns:1.05fr 0.95fr; gap:40px; align-items:center; min-height:90vh; padding:80px 0; }
+.hero-left { max-width:640px; }
+.hero-title { font-size:clamp(3rem,4vw,4.6rem); line-height:1.02; color:#002b55; margin-bottom:20px; }
+.hero-sub { font-size:1.05rem; color:#425270; margin-bottom:26px; }
+.hero-tags { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:30px; }
+.hero-tags span { background:rgba(0,83,162,0.1); color:#003366; padding:10px 16px; border-radius:999px; font-weight:600; font-size:0.95rem; }
+.hero-actions { display:flex; flex-wrap:wrap; gap:16px; }
+.btn { display:inline-flex; align-items:center; justify-content:center; border:none; border-radius:999px; cursor:pointer; transition:all .25s ease; font-weight:600; }
+.btn-primary { background:linear-gradient(90deg,#003366,#005ea7); color:#fff; padding:16px 32px; }
+.btn-primary:hover { transform:translateY(-2px); box-shadow:0 18px 40px rgba(0,83,162,0.22); }
+.btn-secondary { background:#fff; color:#003366; border:1px solid rgba(0,83,162,0.18); padding:16px 32px; }
+.btn-secondary:hover { background:#f4f8ff; }
+.parallax { will-change: transform; transition:transform .22s ease-out; }
+.hero-left.parallax, .hero-card.parallax, .process-card.parallax { transform:translateY(0); }
+.hidden { display:none!important; }
+section, .hero { opacity:0; transform: translateY(30px); animation:fadeUp 0.95s ease forwards; }
+.modal-overlay { position:fixed; inset:0; background:rgba(0,0,0,0.55); display:flex; align-items:center; justify-content:center; padding:24px; z-index:120; }
+.modal-content { width:min(600px,100%); background:#fff; border-radius:28px; padding:32px; box-shadow:0 30px 80px rgba(0,38,80,0.24); position:relative; }
+.modal-close { position:absolute; top:18px; right:18px; background:transparent; border:none; font-size:1.6rem; color:#6b7c95; cursor:pointer; }
+.modal-actions { display:flex; flex-wrap:wrap; gap:14px; margin-top:24px; }
+.hero-card { background:#fff; padding:32px; border-radius:26px; box-shadow:0 26px 60px rgba(0,45,88,0.08); border:1px solid #e7eff8; }
+.hero-card h3 { font-size:1.4rem; color:#002b55; margin-bottom:18px; }
+.hero-card p { color:#51637a; margin-bottom:16px; }
+.hero-card .stat-grid { display:grid; gap:14px; }
+.stat { display:flex; align-items:flex-start; gap:16px; }
+.stat strong { font-size:1.05rem; color:#003366; display:block; }
+.stat small { color:#5f718c; }
+.section { padding:80px 0; }
+.section-title { text-align:center; color:#003366; font-size:clamp(2rem,2.25vw,2.75rem); margin-bottom:18px; }
+.lead { max-width:760px; margin:0 auto 42px; text-align:center; color:#4b617b; font-size:1.02rem; }
+.grid { display:grid; gap:24px; }
+.grid-3 { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.grid-4 { grid-template-columns:repeat(4,minmax(0,1fr)); }
+.feature-card, .detail-card, .module-card, .faq-card, .testimonial-card { background:#fff; border-radius:24px; border:1px solid #e7eff8; box-shadow:0 18px 40px rgba(0,45,88,0.06); text-align:center; }
+.feature-card h3, .module-card h4, .faq-card h4, .testimonial-card h4 { color:#002b55; margin-bottom:16px; }
+.feature-card p, .detail-card p, .module-card p, .faq-card p, .testimonial-card p, .testimonial-card small { color:#505f7f; line-height:1.75; margin:0 auto; }
+.feature-card ul { list-style:disc inside; color:#4c5e78; margin:0 auto 16px; display:inline-block; text-align:left; }
+.feature-card li, .module-card li { margin-bottom:10px; }
+.module-card { overflow:hidden; }
+.module-card img { width:100%; display:block; height:240px; object-fit:cover; }
+.module-card-body { padding:26px 28px 28px; display:grid; gap:18px; }
+.module-badge { display:inline-flex; align-items:center; gap:10px; background:rgba(0,160,255,0.12); color:#0078c7; padding:8px 14px; border-radius:999px; font-size:0.95rem; font-weight:600; }
+.module-card h4 { font-size:1.18rem; margin:0; }
+.module-card ul { list-style:none; margin:0; padding:0; display:grid; gap:12px; }
+.module-card li { display:flex; gap:12px; align-items:flex-start; color:#44596f; line-height:1.7; }
+.module-card li::before { content:''; width:10px; height:10px; margin-top:7px; border-radius:50%; background:#00a1ff; flex-shrink:0; }
+.badge-panel { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px; margin-top:28px; }
+.badge { background:rgba(0,83,162,0.08); color:#003366; padding:26px 20px; border-radius:22px; text-align:center; }
+.badge strong { display:block; font-size:1.4rem; margin-bottom:8px; }
+.badge small { display:block; color:#5a6c8a; }
+.process-grid { display:grid; grid-template-columns:1.15fr 0.85fr; gap:28px; align-items:center; margin-top:32px; }
+.process-card { background:#fff; border-radius:28px; border:1px solid #e7eff8; box-shadow:0 28px 80px rgba(0,45,88,0.08); overflow:hidden; }
+.process-card img { width:100%; display:block; object-fit:cover; }
+.process-text { display:grid; gap:16px; }
+.process-step { background:rgba(0,94,167,0.06); border-radius:22px; padding:22px 24px; border:1px solid rgba(0,94,167,0.14); text-align:center; }
+.process-step h4 { margin:0 0 10px; color:#005ea7; font-size:1rem; letter-spacing:0.08em; }
+.process-step p { margin:0 auto; color:#44596f; line-height:1.75; max-width:360px; }
+.testimonial-grid { position:relative; display:flex; flex-direction:column; align-items:center; gap:18px; }
+.testimonial-slider { display:grid; gap:18px; width:100%; max-width:420px; }
+.slide { display:none; justify-items:center; }
+.slide.active { display:grid; }
+.slide-card { background:#fff; border-radius:24px; overflow:hidden; border:1px solid #e7eff8; box-shadow:0 18px 40px rgba(0,45,88,0.06); transition:transform .4s ease, opacity .4s ease; }
+.slide.active .slide-card { transform:translateY(0); opacity:1; }
+.slide-card { transform:translateY(10px); opacity:.85; }
+.slide img { width:100%; height:200px; object-fit:cover; object-position:center; display:block; }
+.slide-text { padding:20px 18px 22px; }
+.slide-text h3 { font-size:1rem; margin-bottom:10px; color:#002b55; }
+.slide-text p { margin:0 0 12px; color:#4d607d; line-height:1.75; font-size:0.95rem; }
+.slide-text small { color:#5d6a88; display:block; font-size:0.9rem; }
+.slide-dots { display:flex; gap:8px; justify-content:center; margin-top:4px; }
+.slide-dot { width:10px; height:10px; background:rgba(0,83,162,.2); border-radius:50%; cursor:pointer; border:1px solid transparent; transition:background .25s ease, transform .25s ease; }
+.slide-dot.active { background:#005ea7; transform:scale(1.2); border-color:#003366; }
+.faq-list { display:grid; gap:18px; }
+.faq-item details { background:#fff; border:1px solid #e7eff8; border-radius:22px; box-shadow:0 18px 40px rgba(0,45,88,0.06); overflow:hidden; transition:box-shadow .3s ease, border-color .3s ease; }
+.faq-item details[open] { border-color:#005ea7; box-shadow:0 24px 50px rgba(0,45,88,0.08); }
+.faq-item summary { list-style:none; cursor:pointer; padding:22px 26px; display:flex; align-items:center; justify-content:space-between; gap:16px; font-size:1.05rem; color:#002b55; transition:color .3s ease; }
+.faq-item summary:hover { color:#003366; }
+.faq-item summary::-webkit-details-marker { display:none; }
+.faq-item summary::after { content:'+'; font-size:1.2rem; color:#005ea7; transition: transform .25s ease; }
+.faq-item details[open] summary::after { content:'−'; transform:rotate(0deg); }
+.faq-item p { margin:0; padding:0 26px 0; color:#4d607d; line-height:1.75; max-height:0; opacity:0; overflow:hidden; transition:max-height .35s ease, opacity .35s ease, padding .35s ease; }
+.faq-item details[open] p { max-height:320px; opacity:1; padding:0 26px 22px; }
+.highlight { color:#005ea7; font-weight:700; }
+.course-details { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; margin-top:40px; }
+.detail-card { background:#fff; padding:28px; border-radius:24px; border:1px solid #e7eff8; box-shadow:0 18px 40px rgba(0,45,88,0.06); }
+.detail-card h4 { margin-bottom:12px; color:#002b55; }
+.detail-card p { color:#4d607d; }
+.footer { padding:28px 0 40px; text-align:center; color:#66738f; font-size:0.95rem; }
+.footer a { color:#003366; }
+.quick-steps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; margin-top:32px; }
+.step-card { text-align:center; background:#fff; padding:26px; border-radius:24px; border:1px solid #e7eff8; box-shadow:0 18px 40px rgba(0,45,88,0.06); }
+.step-card h4 { font-size:1.05rem; margin-bottom:10px; }
+.step-card p { color:#54647d; }
+.success-grid { display:grid; gap:20px; grid-template-columns:repeat(5,minmax(180px,1fr)); margin-top:40px; }
+.success-card { background:#fff; border-radius:24px; border:1px solid #e7eff8; box-shadow:0 16px 40px rgba(0,45,88,0.08); overflow:hidden; display:grid; min-height:520px; }
+.success-card img { width:100%; height:220px; object-fit:cover; display:block; border-top-left-radius:24px; border-top-right-radius:24px; }
+.success-card-body { padding:20px 18px 22px; display:grid; gap:16px; text-align:center; }
+.success-card-body h3 { font-size:1rem; margin:0; color:#002b55; }
+.success-timeline { display:flex; align-items:center; justify-content:center; gap:12px; flex-wrap:wrap; }
+.success-stage { display:grid; gap:8px; align-items:center; justify-items:center; }
+.status-label { font-size:0.75rem; letter-spacing:0.1em; text-transform:uppercase; color:#005a87; }
+.timeline-cell { min-width:100px; max-width:150px; padding:12px 10px; border:1px solid #e7eff8; border-radius:18px; background:rgba(0,94,167,0.08); text-align:center; color:#003366; font-size:0.92rem; font-weight:600; }
+.timeline-arrow { color:#005ea7; font-size:1.2rem; margin-top:4px; }
+.success-card-meta { display:grid; gap:6px; text-align:center; color:#4f637b; }
+.success-card-meta strong { font-weight:700; color:#002b55; }
+.success-card-meta span { line-height:1.5; font-size:0.92rem; }
+.career-grid { display:grid; gap:20px; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); margin-top:40px; }
+.career-card { background:#fff; border-radius:24px; padding:24px 22px; box-shadow:0 20px 50px rgba(0,45,88,0.08); border:1px solid #e7eff8; display:flex; align-items:center; justify-content:center; gap:14px; min-height:100px; }
+.career-card span { display:inline-flex; align-items:center; justify-content:center; width:42px; height:42px; border-radius:50%; background:rgba(0,94,167,0.12); color:#005a87; font-size:1.15rem; }
+.career-card strong { color:#003366; font-size:1rem; font-weight:600; }
+.career-header { text-align:center; margin-top:0; }
+.career-subtitle { text-align:center; max-width:780px; margin:0 auto 18px; color:#344962; font-size:1.05rem; }
+.video-grid { display:grid; gap:24px; grid-template-columns:repeat(3,minmax(0,1fr)); margin-top:32px; }
+.video-card { background:#fff; border-radius:24px; border:1px solid #e7eff8; box-shadow:0 18px 40px rgba(0,45,88,0.06); overflow:hidden; }
+.video-wrap { position:relative; width:100%; padding-top:56.25%; overflow:hidden; }
+.video-wrap iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+.video-card h4 { margin:16px 18px 8px; color:#002b55; font-size:1.05rem; }
+.video-card p { margin:0 18px 18px; color:#4f6375; line-height:1.7; }
+.certificate-card { background:#fff; border-radius:30px; border:2px solid #f3d88c; box-shadow:0 30px 90px rgba(0,45,88,0.12); margin:0 auto; max-width:1080px; overflow:hidden; }
+.certificate-header { display:flex; align-items:center; justify-content:space-between; gap:20px; padding:28px 38px 22px; border-bottom:1px solid rgba(0,0,0,0.06); }
+.cert-logo { font-weight:700; color:#0f244b; font-size:1.05rem; letter-spacing:0.08em; text-transform:uppercase; }
+.certificate-body { padding:34px 38px 38px; display:grid; gap:18px; align-items:center; text-align:center; }
+.cert-small { margin:0; color:#4f6375; font-size:0.95rem; letter-spacing:0.08em; text-transform:uppercase; }
+.cert-name { margin:0; font-size:2.5rem; color:#0f244b; letter-spacing:0.02em; font-family:'Poppins',sans-serif; }
+.cert-icon { width:110px; height:110px; margin:0 auto; display:grid; place-items:center; font-size:2.5rem; background:rgba(243,216,140,0.18); border-radius:28px; }
+.cert-title { margin:0; color:#1f3a67; font-size:1.1rem; font-weight:700; }
+.cert-footer-row { display:flex; align-items:flex-start; justify-content:space-between; gap:18px; flex-wrap:wrap; margin-top:18px; }
+.cert-seal { flex:1; min-width:220px; background:rgba(243,216,140,0.17); padding:20px 18px; border-radius:22px; color:#1f3a67; font-weight:700; }
+.cert-signature { flex:1; min-width:220px; display:grid; gap:10px; text-align:left; }
+.cert-sign { color:#1f3a67; font-weight:700; }
+.cert-date { color:#4f6375; font-size:0.95rem; }
+@media(max-width:1080px){ .certificate-header{flex-direction:column; align-items:center;} .cert-footer-row{justify-content:center;} }
+@media(max-width:760px){ .certificate-card{border-width:1px;} .certificate-body{padding:24px 18px 22px;} .certificate-header{padding:24px 18px 16px;} }
+.sticky-banner { position:fixed; bottom:24px; left:24px; right:24px; z-index:60; background:linear-gradient(90deg,#003366,#005ea7); color:#fff; padding:18px 24px; border-radius:22px; box-shadow:0 24px 60px rgba(0,45,88,0.24); display:flex; align-items:center; justify-content:space-between; gap:16px; }
+.sticky-actions { display:flex; gap:12px; flex-wrap:wrap; }
+.sticky-actions a, .sticky-actions button { background:#00a1ff; color:#fff; border:none; border-radius:999px; padding:12px 22px; cursor:pointer; transition:background .25s ease; }
+.sticky-actions a:hover, .sticky-actions button:hover { background:#0078c7; }
+.sticky-close { background:transparent; border:1px solid rgba(255,255,255,0.4); color:#fff; }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+@media(max-width:1080px){
+  .hero { grid-template-columns:1fr; padding-top:60px; }
+  .hero-left, .hero-card { width:100%; }
+  .grid-4, .grid-3, .badge-panel, .course-details, .quick-steps, .success-grid, .career-grid, .video-grid, .process-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .testimonial-grid, .faq-grid { grid-template-columns:1fr 1fr; }
+  .hero-actions { justify-content:center; }
+  .lead { max-width:100%; }
+  .success-card { min-height:auto; }
+}
+@media(max-width:760px){
+  .navbar { flex-direction:column; align-items:flex-start; }
+  .menu { flex-wrap:wrap; gap:12px; }
+  .badge-panel, .course-details, .quick-steps, .grid-3, .grid-4, .success-grid, .career-grid, .video-grid, .process-grid { grid-template-columns:1fr; }
+  .hero { padding-top:40px; }
+  .hero-title, .hero-sub, .section-title, .lead, .career-subtitle { text-align:center; }
+  .hero-actions { justify-content:center; }
+  .hero-card { padding:24px; }
+  .hero-card h3 { text-align:center; }
+  .success-card img { height:180px; }
+  .success-card-body { padding:18px; }
+  .timeline-cell { min-width:90px; max-width:130px; }
+  .certificate-card { border-width:1px; }
+  .certificate-header { flex-direction:column; align-items:center; text-align:center; gap:10px; }
+  .cert-footer-row { flex-direction:column; align-items:center; text-align:center; }
+  .cert-signature { text-align:center; }
+  .sticky-banner { flex-direction:column; align-items:flex-start; padding:16px; }
+  .sticky-actions { width:100%; justify-content:center; }
+  .sticky-actions a, .sticky-actions button { width:100%; text-align:center; }
+  .course-details, .badge-panel, .quick-steps, .success-grid, .career-grid { gap:18px; }
+  .video-card h4 { text-align:center; }
+  .process-card img { height:auto; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="brand">HRD Antwerp Education</div>
+      <nav class="menu" aria-label="Primary navigation">
+        <a href="#overview">Overview</a>
+        <a href="#curriculum">Curriculum</a>
+        <a href="#batches">Batches</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main class="container">
+  <section class="hero" id="hero">
+    <div class="hero-left parallax">
+      <p class="hero-tags"><span>HRD Antwerp Mumbai</span><span>Polished Diamond Graduate Course</span><span>BKC Practical Training</span></p>
+      <h1 class="hero-title">Polished Diamond Graduate Course in Mumbai</h1>
+      <p class="hero-sub">A premium Mumbai-based diamond grading and appraisal programme by HRD Antwerp Education. Limited Mumbai seats at <span class="highlight">₹240,000</span> with EMI support — designed for diamond traders, jewellery professionals, and quality controllers.</p>
+      <div class="hero-notes">
+        <div class="hero-note"><span class="hero-note-icon">🏢</span><p>Live Mumbai classroom training with real diamond labs.</p></div>
+        <div class="hero-note"><span class="hero-note-icon">🎓</span><p>HRD Antwerp certification recognized by buyers, exporters, and retailers.</p></div>
+        <div class="hero-note"><span class="hero-note-icon">⚡</span><p>Fast batch confirmation for May 2026 with limited seats available.</p></div>
+      </div>
+      <div class="hero-actions">
+        <button class="btn btn-primary" onclick="scrollToForm()">Enroll Now</button>
+        <button class="btn btn-secondary" onclick="downloadBrochure()">Download Brochure</button>
+      </div>
+    </div>
+    <aside class="hero-card parallax" id="form" aria-labelledby="form-title">
+      <h3 id="form-title">Get Course Details</h3>
+      <p>Fill in your details and our Mumbai team will contact you with batch dates, fees and course schedule.</p>
+      <div class="stat-grid">
+        <div class="stat"><strong>8 Weeks</strong><small>Intensive live sessions</small></div>
+        <div class="stat"><strong>100%</strong><small>Practical diamond grading</small></div>
+        <div class="stat"><strong>Global</strong><small>HRD Antwerp certification</small></div>
+        <div class="stat"><strong>BKC</strong><small>Central Mumbai location</small></div>
+      </div>
+      <div style="margin-top:24px; display:grid; gap:14px;">
+        <input type="text" placeholder="Full Name" style="width:100%;padding:14px 16px;border:1px solid #d7e3f2;border-radius:14px;">
+        <input type="tel" placeholder="Phone Number" style="width:100%;padding:14px 16px;border:1px solid #d7e3f2;border-radius:14px;">
+        <input type="email" placeholder="Email Address" style="width:100%;padding:14px 16px;border:1px solid #d7e3f2;border-radius:14px;">
+        <button class="btn btn-primary" onclick="submitForm()">Request Callback</button>
+      </div>
+    </aside>
+  </section>
+  <section class="section" id="overview">
+    <h2 class="section-title">Course Overview</h2>
+    <p class="lead">This polished diamond graduate programme is built for Mumbai jewellery professionals who want to master diamond grading, valuation and quality control with the international credibility of HRD Antwerp certification.</p>
+    <div class="course-details">
+      <div class="detail-card">
+        <span class="card-icon">💎</span>
+        <h4>Practical Learning</h4>
+        <p>Live sessions with real diamonds, grading microscopes, and HRD lab standards help you apply knowledge the moment you learn it.</p>
+      </div>
+      <div class="detail-card">
+        <span class="card-icon">📍</span>
+        <h4>Mumbai Relevance</h4>
+        <p>Designed around the Mumbai trade ecosystem, covering Zaveri Bazaar, BKC, Lower Parel, and jewellery export workflows.</p>
+      </div>
+      <div class="detail-card">
+        <span class="card-icon">🎓</span>
+        <h4>Certification</h4>
+        <p>HRD Antwerp certification recognized across India and international diamond markets, enhancing your credibility.</p>
+      </div>
+      <div class="detail-card">
+        <span class="card-icon">🚀</span>
+        <h4>Career Outcomes</h4>
+        <p>Prepare for roles in grading labs, retail jewellery stores, export houses, diamond sourcing, and quality assurance.</p>
+      </div>
+    </div>
+    <div class="badge-panel">
+      <div class="badge"><strong>75+</strong><small>Hours of training</small></div>
+      <div class="badge"><strong>12</strong><small>Industry topics</small></div>
+      <div class="badge"><strong>4.8/5</strong><small>Student satisfaction</small></div>
+      <div class="badge"><strong>9</strong><small>Batch locations in Mumbai</small></div>
+    </div>
+  </section>
+  <section class="section" id="admission-process">
+    <h2 class="section-title">Admission Process</h2>
+    <p class="lead">A clear Mumbai admission journey for HRD Antwerp students — from enquiry to batch confirmation.</p>
+    <div class="process-grid">
+      <div class="process-card parallax">
+        <img src="process.png" alt="Polished Diamond Course admission process" />
+      </div>
+      <div class="process-text">
+        <div class="process-step">
+          <h4>STEP 1</h4>
+          <p>Fill up the enquiry form to share your details and Mumbai training goals.</p>
+        </div>
+        <div class="process-step">
+          <h4>STEP 2</h4>
+          <p>Schedule a consultation with our student success managers through WhatsApp or a call.</p>
+        </div>
+        <div class="process-step">
+          <h4>STEP 3</h4>
+          <p>Receive course guidance, batch options, and payment support tailored for Mumbai professionals.</p>
+        </div>
+        <div class="process-step">
+          <h4>STEP 4</h4>
+          <p>Confirm your seat and start the HRD Antwerp Polished Diamond Course at BKC or Lower Parel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="curriculum">
+    <h2 class="section-title">Curriculum</h2>
+    <p class="lead">A balanced Mumbai course structure with strong emphasis on polished diamond grading, quality control and trade skills.</p>
+    <div class="grid grid-3">
+      <div class="module-card">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1200&q=80" alt="Diamond basics module">
+        <div class="module-card-body">
+          <span class="module-badge">Module - 1</span>
+          <h4>Diamond Basics – Origin, Properties & Processing</h4>
+          <ul>
+            <li>Introduction to diamonds and diamond sources</li>
+            <li>Properties of diamonds</li>
+            <li>Formation, mining and sorting techniques</li>
+            <li>Process from rough diamond to polished gem</li>
+            <li>Identification of rough diamonds</li>
+          </ul>
+        </div>
+      </div>
+      <div class="module-card">
+        <img src="https://images.unsplash.com/photo-1527509330014-df88db34a8f2?auto=format&fit=crop&w=1200&q=80" alt="Advanced grading module">
+        <div class="module-card-body">
+          <span class="module-badge">Module - 2</span>
+          <h4>Advanced Grading – 7C & 7S Framework</h4>
+          <ul>
+            <li>In-depth 7C & 7S training with practical sessions</li>
+            <li>Clarity grading using advanced mapping</li>
+            <li>Internal and external feature analysis</li>
+            <li>Practical grading & quality control in mounted jewellery</li>
+            <li>Unique system to detect minute defects in premium diamonds</li>
+          </ul>
+        </div>
+      </div>
+      <div class="module-card">
+        <img src="https://images.unsplash.com/photo-1529429617124-2fcc1ec0e6c2?auto=format&fit=crop&w=1200&q=80" alt="Color grading module">
+        <div class="module-card-body">
+          <span class="module-badge">Module - 3</span>
+          <h4>Color Grading – Standards & Fancy Hues</h4>
+          <ul>
+            <li>Color grading as per international standards</li>
+            <li>Diamond colour range from D to Z</li>
+            <li>Practical colour grading techniques</li>
+            <li>Understanding fancy coloured diamonds</li>
+            <li>Fluorescence and its impact on value</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="batches">
+    <h2 class="section-title">Mumbai Batch Details</h2>
+    <p class="lead">Select the best batch for your schedule. Practical Mumbai timings and flexible weekday or weekend classes.</p>
+    <div class="batch-banner"><img src="https://images.unsplash.com/photo-1518546305924-5b22ec0a68c4?auto=format&fit=crop&w=1200&q=80" alt="Mumbai diamond training batch" /></div>
+    <div class="grid grid-3">
+      <div class="feature-card">
+        <span class="card-icon">📅</span>
+        <h3>Next Batch</h3>
+        <p>Starting 12 May 2026 at Bandra Kurla Complex (BKC). Reserve your seat now, limited to 12 participants per batch.</p>
+      </div>
+      <div class="feature-card">
+        <span class="card-icon">⏰</span>
+        <h3>Schedule</h3>
+        <p>Mon, Wed & Fri • 5:00 PM – 8:00 PM plus one intensive Saturday lab session.</p>
+      </div>
+      <div class="feature-card">
+        <span class="card-icon">💰</span>
+        <h3>Fees & Support</h3>
+        <p>₹240,000 (exclusive) with EMI support, premium materials and high-touch Mumbai admissions guidance.</p>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="benefits">
+    <h2 class="section-title">Why This Course</h2>
+    <p class="lead">Built for the Mumbai market, the programme combines certification, hands-on practice and career-ready skills.</p>
+    <div class="grid grid-3">
+      <div class="feature-card">
+        <h3>HRD Antwerp Standard</h3>
+        <p>Official certification that enhances trust with buyers, exporters and retailers in Mumbai.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Practical Diamond Lab</h3>
+        <p>Hands-on lab training with polished diamonds, microscopes and grading instruments.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Industry Connections</h3>
+        <p>Gain access to Mumbai jewellery networks, export houses, and trade mentors.</p>
+      </div>
+    </div>
+    <div class="quick-steps">
+      <div class="step-card"><span class="card-icon">📝</span><h4>1. Enquire</h4><p>Share your details using the course form.</p></div>
+      <div class="step-card"><span class="card-icon">👩‍🏫</span><h4>2. Attend</h4><p>Join interactive sessions and practical grading labs.</p></div>
+      <div class="step-card"><span class="card-icon">🎯</span><h4>3. Certify</h4><p>Receive HRD Antwerp certification and jumpstart your diamond career.</p></div>
+    </div>
+  </section>
+  <section class="section" id="success-stories">
+    <h2 class="section-title">PDG Success Stories</h2>
+    <p class="lead">From Classroom to Industry — Inspiring success stories of our alumni.</p>
+    <div class="success-grid">
+      <div class="success-card">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1200&q=80" alt="Alumni success Anushka Jain">
+        <div class="success-card-body">
+          <h3>Anushka Jain</h3>
+          <div class="success-timeline">
+            <div class="success-stage">
+              <span class="status-label">Before</span>
+              <div class="timeline-cell">HRD Antwerp</div>
+            </div>
+            <div class="timeline-arrow">→</div>
+            <div class="success-stage">
+              <span class="status-label">After</span>
+              <div class="timeline-cell">Anushka Jewellers</div>
+            </div>
+          </div>
+          <div class="success-card-meta">
+            <strong>Scaled up jewellery business</strong>
+            <span>From existing small scale to influencer-led brand</span>
+          </div>
+        </div>
+      </div>
+      <div class="success-card">
+        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1200&q=80" alt="Alumni success Rajiv Popley">
+        <div class="success-card-body">
+          <h3>Rajiv Popley</h3>
+          <div class="success-timeline">
+            <div class="success-stage">
+              <span class="status-label">Before</span>
+              <div class="timeline-cell">HRD Antwerp</div>
+            </div>
+            <div class="timeline-arrow">→</div>
+            <div class="success-stage">
+              <span class="status-label">After</span>
+              <div class="timeline-cell">Popley & Sons</div>
+            </div>
+          </div>
+          <div class="success-card-meta">
+            <strong>Transitioned into legacy brand</strong>
+            <span>Fresher to leading heritage jewellery house</span>
+          </div>
+        </div>
+      </div>
+      <div class="success-card">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=80" alt="Alumni success Prapanji Kota">
+        <div class="success-card-body">
+          <h3>Prapanji Kota</h3>
+          <div class="success-timeline">
+            <div class="success-stage">
+              <span class="status-label">Before</span>
+              <div class="timeline-cell">Fresher</div>
+            </div>
+            <div class="timeline-arrow">→</div>
+            <div class="success-stage">
+              <span class="status-label">After</span>
+              <div class="timeline-cell">Réia Diamond Jewelry</div>
+            </div>
+          </div>
+          <div class="success-card-meta">
+            <strong>Started a premium lab-grown diamond brand</strong>
+            <span>From fresher to jewellery entrepreneur</span>
+          </div>
+        </div>
+      </div>
+      <div class="success-card">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1200&q=80" alt="Alumni success Saloni Nahar">
+        <div class="success-card-body">
+          <h3>Saloni Nahar</h3>
+          <div class="success-timeline">
+            <div class="success-stage">
+              <span class="status-label">Before</span>
+              <div class="timeline-cell">HRD Antwerp</div>
+            </div>
+            <div class="timeline-arrow">→</div>
+            <div class="success-stage">
+              <span class="status-label">After</span>
+              <div class="timeline-cell">Adorna Jewelry</div>
+            </div>
+          </div>
+          <div class="success-card-meta">
+            <strong>Stepped into branded jewellery retail</strong>
+            <span>From fresher to premium jewellery brand</span>
+          </div>
+        </div>
+      </div>
+      <div class="success-card">
+        <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=1200&q=80" alt="Alumni success Aarj Jain">
+        <div class="success-card-body">
+          <h3>Aarj Jain</h3>
+          <div class="success-timeline">
+            <div class="success-stage">
+              <span class="status-label">Before</span>
+              <div class="timeline-cell">HRD Antwerp</div>
+            </div>
+            <div class="timeline-arrow">→</div>
+            <div class="success-stage">
+              <span class="status-label">After</span>
+              <div class="timeline-cell">Siddhi Jewels</div>
+            </div>
+          </div>
+          <div class="success-card-meta">
+            <strong>Expanded into manufacturing</strong>
+            <span>From fresher to jewellery production scale-up</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="career-edge">
+    <h2 class="section-title career-header">CAREER EDGE</h2>
+    <p class="career-subtitle">Explore diverse opportunities for your future!</p>
+    <div class="career-grid">
+      <div class="career-card"><span>💎</span><strong>Diamond Buyer</strong></div>
+      <div class="career-card"><span>💎</span><strong>Diamond Assorter</strong></div>
+      <div class="career-card"><span>💎</span><strong>Lab Owner</strong></div>
+      <div class="career-card"><span>💎</span><strong>Importer / Exporter</strong></div>
+      <div class="career-card"><span>💎</span><strong>Diamond Broker</strong></div>
+      <div class="career-card"><span>💎</span><strong>Showroom Owner</strong></div>
+    </div>
+  </section>
+  <section class="section" id="certification">
+    <h2 class="section-title">Polished Diamond Course Certification</h2>
+    <p class="lead">This certificate is recognized by the entire diamond industry across India.</p>
+    <div class="certificate-card">
+      <div class="certificate-header">
+        <div class="cert-logo">HRD Antwerp</div>
+        <div class="cert-logo">Learnathon</div>
+      </div>
+      <div class="certificate-body">
+        <p class="cert-small">Award this Diploma to</p>
+        <h3 class="cert-name">Anushka Jain</h3>
+        <p class="cert-small">who has successfully completed</p>
+        <div class="cert-icon">💎</div>
+        <p class="cert-title">Polished Diamond Graduate</p>
+        <div class="cert-footer-row">
+          <div class="cert-seal">Quality Assured</div>
+          <div class="cert-signature">
+            <div class="cert-sign">Authorized Signatory</div>
+            <div class="cert-date">Date: 14-05-2025</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="testimonials">
+    <h2 class="section-title">Mumbai Alumni Success</h2>
+    <p class="lead">Students from Zaveri Bazaar, Lower Parel, Andheri and BKC trust this programme for a serious diamond career upgrade.</p>
+    <div class="testimonial-grid">
+      <div class="testimonial-slider" id="alumniSlideshow">
+        <div class="slide active">
+          <div class="slide-card">
+            <img src="https://images.unsplash.com/photo-1518459031867-a89b944bffe4?auto=format&fit=crop&w=1200&q=80" alt="Mumbai diamond alumni">
+            <div class="slide-text">
+              <h3>Ankit Patel — Diamond Trader</h3>
+              <p>“The BKC classroom was excellent, and the grading labs were exactly what our export house needed. I now feel confident grading diamonds on my own.”</p>
+              <small>Mumbai Alumni, Zaveri Bazaar</small>
+            </div>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="slide-card">
+            <img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=1200&q=80" alt="Graduate diploma in Mumbai">
+            <div class="slide-text">
+              <h3>Seema Joshi — Retail Manager</h3>
+              <p>“A practical course with HRD Antwerp credibility. My store clients trust our grading reports more than ever.”</p>
+              <small>Mumbai Alumni, Lower Parel</small>
+            </div>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="slide-card">
+            <img src="https://images.unsplash.com/photo-1496317899792-9d7dbcd928a1?auto=format&fit=crop&w=1200&q=80" alt="Mumbai jewellery course success">
+            <div class="slide-text">
+              <h3>Rohit Shah — Jewellery Consultant</h3>
+              <p>“The course helped me transition from jewellery design to diamond appraisals. The Mumbai batch schedule was easy to follow.”</p>
+              <small>Mumbai Alumni, Andheri</small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-dots" id="slideDots"></div>
+    </div>
+  </section>
+  <section class="section" id="alumni-voices">
+    <h2 class="section-title">Listen to Alumni</h2>
+    <p class="lead">Hear Mumbai graduates talk about their learning journey, career growth, and why this HRD Antwerp course changed their diamond careers.</p>
+    <div class="video-grid">
+      <div class="video-card">
+        <div class="video-wrap">
+          <iframe src="https://www.youtube.com/embed/ysz5S6PUM-U" title="Mumbai alumni testimonial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <h4>Anushka Jain</h4>
+        <p>From diamond trainee to jewellery entrepreneur.</p>
+      </div>
+      <div class="video-card">
+        <div class="video-wrap">
+          <iframe src="https://www.youtube.com/embed/C0DPdy98e4c" title="Mumbai alumni testimonial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <h4>Rajiv Popley</h4>
+        <p>Legacy brand growth after HRD Antwerp training.</p>
+      </div>
+      <div class="video-card">
+        <div class="video-wrap">
+          <iframe src="https://www.youtube.com/embed/Io0fBr1XBUA" title="Mumbai alumni testimonial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <h4>Saloni Nahar</h4>
+        <p>How the course helped her enter premium retail.</p>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="faq">
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <details open>
+          <summary>Who should join?</summary>
+          <p>Diamond traders, quality controllers, jewellery professionals, retail managers, and anyone seeking HRD Antwerp certification in Mumbai.</p>
+        </details>
+      </div>
+      <div class="faq-item">
+        <details>
+          <summary>Where is the training held?</summary>
+          <p>At a professional Mumbai training centre near Bandra Kurla Complex, with easy access from major jewellery hubs.</p>
+        </details>
+      </div>
+      <div class="faq-item">
+        <details>
+          <summary>What are the eligibility criteria?</summary>
+          <p>Open to beginners and experienced professionals. Basic interest in diamonds and a minimum of 10th pass is preferred.</p>
+        </details>
+      </div>
+      <div class="faq-item">
+        <details>
+          <summary>How do I reserve a seat?</summary>
+          <p>Use the enquiry form, WhatsApp advisor, or enrol button to confirm your seat for the next Mumbai batch.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+<div class="modal-overlay hidden" id="ctaPopup" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+  <div class="modal-content">
+    <button class="modal-close" onclick="hidePopup()" aria-label="Close popup">×</button>
+    <h2 id="popupTitle">Mumbai Diamond Enrollment Offer</h2>
+    <p>Ready to secure your seat for the Polished Diamond Graduate Course in Mumbai? Download the brochure or reserve your seat now.</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" onclick="scrollToForm()">Reserve Seat</button>
+      <button class="btn btn-secondary" onclick="downloadBrochure()">Download Brochure</button>
+    </div>
+  </div>
+</div>
+<div class="sticky-banner" id="stickyBanner" role="region" aria-label="Reserve Mumbai batch seat">
+  <div>
+    <strong>Last few seats available for the Mumbai polished diamond batch.</strong>
+    <p style="margin:8px 0 0; color:rgba(255,255,255,0.88);">Book now and get your Mumbai batch confirmation in 2 hours.</p>
+  </div>
+  <div class="sticky-actions">
+    <button class="btn btn-primary" onclick="scrollToForm()">Reserve Seat</button>
+    <a href="https://wa.me/918108849398?text=Hello%20HRD%20Antwerp%20Team%2C%20I%20am%20interested%20in%20the%20Mumbai%20Polished%20Diamond%20Course.%20Please%20share%20batch%20details." target="_blank" rel="noreferrer noopener">WhatsApp Now</a>
+    <button class="sticky-close" onclick="closeBanner()">Close</button>
+  </div>
+</div>
+<footer class="footer">
+  <div class="container">HRD Antwerp Education Mumbai • Practical polished diamond training with global certification.</div>
+</footer>
+<script>
+function scrollToForm() {
+  document.getElementById('form').scrollIntoView({ behavior:'smooth' });
+}
+function submitForm() {
+  alert('Thank you! Our Mumbai admissions team will contact you soon.');
+}
+function downloadBrochure() {
+  alert('Your brochure is ready. Please check your email or contact us on WhatsApp for immediate access.');
+}
+function closeBanner() {
+  var banner = document.getElementById('stickyBanner');
+  if (banner) banner.style.display = 'none';
+}
+function updateParallax() {
+  var y = window.scrollY;
+  var heroLeft = document.querySelector('.hero-left.parallax');
+  var heroCard = document.querySelector('.hero-card.parallax');
+  var processCard = document.querySelector('.process-card.parallax');
+  if (heroLeft) heroLeft.style.transform = 'translateY(' + (y * 0.08) + 'px)';
+  if (heroCard) heroCard.style.transform = 'translateY(' + (y * 0.04) + 'px)';
+  if (processCard) {
+    var rect = processCard.getBoundingClientRect();
+    if (rect.top < window.innerHeight) {
+      processCard.style.transform = 'translateY(' + ((window.innerHeight - rect.top) * 0.04) + 'px)';
+    }
+  }
+}
+function showPopup() {
+  var popup = document.getElementById('ctaPopup');
+  if (!popup || !popup.classList.contains('hidden')) return;
+  popup.classList.remove('hidden');
+  popup.setAttribute('aria-hidden', 'false');
+}
+function hidePopup() {
+  var popup = document.getElementById('ctaPopup');
+  if (popup) {
+    popup.classList.add('hidden');
+    popup.setAttribute('aria-hidden', 'true');
+  }
+}
+var popupVisible = false;
+var currentSlide = 0;
+var slideInterval = null;
+
+function updateSlideDots() {
+  var dots = document.querySelectorAll('.slide-dot');
+  dots.forEach(function(dot, index) {
+    dot.classList.toggle('active', index === currentSlide);
+  });
+}
+
+function showSlide(index) {
+  var slides = document.querySelectorAll('.slide');
+  if (!slides.length) return;
+  currentSlide = (index + slides.length) % slides.length;
+  slides.forEach(function(slide, idx) {
+    slide.classList.toggle('active', idx === currentSlide);
+  });
+  updateSlideDots();
+}
+
+function nextSlide() {
+  showSlide(currentSlide + 1);
+}
+
+function prevSlide() {
+  showSlide(currentSlide - 1);
+}
+
+function buildSlideDots() {
+  var dotsContainer = document.getElementById('slideDots');
+  var slides = document.querySelectorAll('.slide');
+  if (!dotsContainer || !slides.length) return;
+  dotsContainer.innerHTML = '';
+  slides.forEach(function(_, index) {
+    var dot = document.createElement('button');
+    dot.type = 'button';
+    dot.className = 'slide-dot' + (index === currentSlide ? ' active' : '');
+    dot.onclick = function() { showSlide(index); };
+    dot.setAttribute('aria-label', 'Show slide ' + (index + 1));
+    dotsContainer.appendChild(dot);
+  });
+}
+
+function initSlideshow() {
+  buildSlideDots();
+  showSlide(currentSlide);
+  if (slideInterval) clearInterval(slideInterval);
+  slideInterval = setInterval(nextSlide, 11000);
+}
+
+window.addEventListener('load', function() {
+  initSlideshow();
+  updateParallax();
+  setTimeout(function() {
+    if (!popupVisible) { showPopup(); popupVisible = true; }
+  }, 12000);
+});
+window.addEventListener('scroll', function() {
+  updateParallax();
+  if (popupVisible) return;
+  var triggerPoint = document.documentElement.scrollHeight * 0.55;
+  if (window.scrollY > triggerPoint) {
+    showPopup(); popupVisible = true;
+  }
+});
+window.addEventListener('resize', updateParallax);
+document.addEventListener('mouseleave', function(event) {
+  if (popupVisible) return;
+  if (event.clientY <= 10) {
+    showPopup(); popupVisible = true;
+  }
+});
+</script>
+</body>
+</html>
